@@ -1,0 +1,25 @@
+name: astrbot_plugin_stream_segment
+display_name: 流式输出实时分段增强
+short_desc: 让不支持原生流式平台的「实时分段回复」直接读取 WebUI 分段正则、内容过滤规则与发送间隔。
+desc: |
+  在开启「流式输出」+「不支持流式回复的平台：实时分段回复」时，AstrBot 默认使用硬编码标点切分，无法读取 WebUI「分段回复」中的自定义正则、内容过滤正则与发送间隔。
+  本插件无侵入接管非流式平台的实时分段降级逻辑，在完整保留流式首句极速响应的同时，动态应用 WebUI「分段回复」配置，支持换行分段、标点分段、句尾句号清理与智能间隔控制。
+version: 1.0.0
+author: Hanzz258
+repo: https://github.com/Hanzz258/astrbot_plugin_stream_segment
+social_link: https://github.com/Hanzz258
+category: 工具
+astrbot_version: ">=4.17.0"
+support_platforms:
+  - aiocqhttp
+  - weixin_oc
+  - slack
+  - line
+  - mattermost
+  - misskey
+tags:
+  - 流式输出
+  - 分段回复
+  - 实时分段
+  - 正则分段
+  - OneBot
